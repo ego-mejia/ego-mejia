@@ -23,9 +23,9 @@ But I'll give you a Bullet List of things I appreciate in my life:
   <a href='https://www.linkedin.com/in/mejiafernando/'>
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href='https://www.instagram.com/ego_mejia/'>
+  <!-- <a href='https://www.instagram.com/ego_mejia/'>
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  </a> -->
   <a href="https://twitter.com/ego_Mejia">
     <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
   </a>
