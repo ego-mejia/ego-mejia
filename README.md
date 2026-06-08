@@ -2,7 +2,7 @@
 
 # FERNANDO MEJÍA
 
-`FULL STACK ENGINEER` • `AI ENGINEER`
+`AI ENGINEER` • `FULL STACK ENGINEER` 
 
 Building AI products, developer tools and software that solves real problems.
 
@@ -25,8 +25,9 @@ fernando@github:~$ whoami
 
 Fernando Mejía
 
-Full Stack Engineer
 AI Engineer
+
+Husband and Father
 
 🇲🇽 Mexico
 ```
@@ -38,11 +39,11 @@ AI Engineer
 ```bash
 fernando@github:~$ cat about.txt
 
-Learning how to become a tech entrepreneur.
+Becoming a 10x Engineer.
 
 Mission:
 Build technology that positively
-impacts at least 1,000 people.
+impacts at least 1,000,000 people.
 ```
 
 ---
@@ -70,7 +71,7 @@ fernando@github:~$ ls ~/links
 ```bash
 fernando@github:~$ systemctl status fernando
 
-● Building VITAE GAP
+● Building VITAEGAP
 
 ● Learning AI Systems
 
@@ -88,11 +89,11 @@ fernando@github:~$ history --milestones
 
 ✓ Got Married
 
+✓ Became a Father
+
 ✓ Skydived
 
 ✓ Started Master's Degree in AI
-
-✓ Got a Dog
 
 ✓ Traveled across Europe & Asia
 ```
@@ -112,21 +113,11 @@ fernando@github:~$ skills --list
 
 • LLMOps
 
-• Retrieval-Augmented Generation (RAG)
-
-• AI Product Development
-
 • Software Architecture
 
 • Distributed Systems
 
-• Backend Engineering
-
 • Full Stack Development
-
-• Cloud Infrastructure
-
-• Enterprise Automation
 ```
 
 </td>
