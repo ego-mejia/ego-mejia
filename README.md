@@ -1,141 +1,21 @@
-<div align="center">
+<p align="center"><img src="assets/g6-route.svg" width="100%" alt="The route so far"></p>
 
-# FERNANDO MEJÍA
+<p align="center">
+<a href="https://egomachina.com"><img src="assets/g6-egomachina.svg" width="49%" alt="Ego Machina"></a>
+<a href="https://vitaegap.com"><img src="assets/g6-vitaegap.svg" width="49%" alt="Vitae Gap"></a>
+</p>
 
-`AI ENGINEER` • `FULL STACK ENGINEER` 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/g6-inventory-dark.svg"><img src="assets/g6-inventory-light.svg" width="100%" alt="Inventory: what I work with"></picture></p>
 
-Building AI products, developer tools and software that solves real problems.
+<p align="center">
+<a href="https://www.egomejia.com"><img src="assets/g6-btn-site-light.svg#gh-light-mode-only" width="24%" alt="EGOMEJIA.COM"></a>
+<a href="https://www.egomejia.com"><img src="assets/g6-btn-site-dark.svg#gh-dark-mode-only" width="24%" alt="EGOMEJIA.COM"></a>
+<a href="https://egomejia.bearblog.dev"><img src="assets/g6-btn-blog-light.svg#gh-light-mode-only" width="24%" alt="BLOG"></a>
+<a href="https://egomejia.bearblog.dev"><img src="assets/g6-btn-blog-dark.svg#gh-dark-mode-only" width="24%" alt="BLOG"></a>
+<a href="https://www.linkedin.com/in/mejiafernando"><img src="assets/g6-btn-linkedin-light.svg#gh-light-mode-only" width="24%" alt="LINKEDIN"></a>
+<a href="https://www.linkedin.com/in/mejiafernando"><img src="assets/g6-btn-linkedin-dark.svg#gh-dark-mode-only" width="24%" alt="LINKEDIN"></a>
+<a href="https://x.com/ego_Mejia"><img src="assets/g6-btn-x-light.svg#gh-light-mode-only" width="24%" alt="X"></a>
+<a href="https://x.com/ego_Mejia"><img src="assets/g6-btn-x-dark.svg#gh-dark-mode-only" width="24%" alt="X"></a>
+</p>
 
-</div>
-
----
-
-<div align="center">
-
-<table width="85%">
-
-<tr>
-
-<td width="35%" valign="top">
-
-## PROFILE
-
-```
-fernando@github:~$ whoami
-
-Fernando Mejía
-
-AI Engineer
-
-Husband and Father
-
-🇲🇽 Mexico
-```
-
----
-
-## ABOUT
-
-```bash
-fernando@github:~$ cat about.txt
-
-Becoming a 10x Engineer.
-
-Mission:
-Build technology that positively
-impacts at least 1,000,000 people.
-```
-
----
-
-## LINKS
-
-```bash
-fernando@github:~$ ls ~/links
-
-🌐 https://www.egomejia.com
-
-🧠 https://www.egomachina.com
-
-💼 https://www.linkedin.com/in/mejiafernando
-
-🐙 https://github.com/ego-mejia
-```
-
-</td>
-
-<td width="65%" valign="top">
-
-## CURRENT STATUS
-
-```bash
-fernando@github:~$ systemctl status fernando
-
-● Building VITAEGAP
-
-● Learning AI Systems
-
-● Improving LLM Engineering
-
-● Growing personal brand
-```
-
----
-
-## MILESTONES
-
-```bash
-fernando@github:~$ history --milestones
-
-✓ Got Married
-
-✓ Became a Father
-
-✓ Skydived
-
-✓ Started Master's Degree in AI
-
-✓ Traveled across Europe & Asia
-```
-
----
-
-## CORE EXPERTISE
-
-```bash
-fernando@github:~$ skills --list
-
-• Agentic Systems
-
-• AI Engineering
-
-• Multi-Agent Architectures
-
-• LLMOps
-
-• Software Architecture
-
-• Distributed Systems
-
-• Full Stack Development
-```
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-```console
-fernando@github:~$ echo "Build. Learn. Ship. Repeat."
-
-Build. Learn. Ship. Repeat.
-```
-
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/g6-parade-dark.svg"><img src="assets/g6-parade-light.svg" width="100%" alt="Darwin walking with the villagers"></picture></p>
